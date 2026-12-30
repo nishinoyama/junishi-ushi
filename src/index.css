@@ -41,3 +41,131 @@ button {
 	outline: 2px solid var(--accent);
 	outline-offset: 4px;
 }
+
+.portfolio {
+	width: min(100% - 2 * clamp(20px, 5vw, 72px), 1160px);
+	margin-inline: auto;
+	padding-block: clamp(24px, 7vh, 80px);
+}
+
+.hero {
+	display: grid;
+	grid-template-columns: minmax(0, 1.16fr) minmax(0, 1fr);
+	align-items: center;
+	gap: clamp(24px, 4.5vw, 72px);
+}
+
+.identity h1 {
+	margin: 0 0 clamp(22px, 4vw, 48px);
+	font-size: clamp(40px, 7.3vw, 100px);
+	font-weight: 800;
+	letter-spacing: -0.055em;
+	line-height: 0.98;
+}
+
+.portrait {
+	display: block;
+	aspect-ratio: 1;
+	overflow: hidden;
+	border-radius: 14px;
+	background: #151d26;
+}
+
+.portrait img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.profiles {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0 20px;
+	padding: 0;
+	margin: 0;
+	list-style: none;
+}
+
+.profiles li {
+	border-top: 1px solid var(--line);
+}
+
+.profiles li:nth-last-child(-n + 2) {
+	border-bottom: 1px solid var(--line);
+}
+
+.profiles a {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 8px;
+	min-height: 54px;
+	padding-inline: 6px;
+	color: var(--text);
+	font-size: 0.9375rem;
+	font-weight: 650;
+	text-decoration: none;
+}
+
+.profiles a span {
+	color: var(--accent);
+	font-size: 1.125rem;
+	font-weight: 500;
+}
+
+.profiles a:hover,
+.profiles a:focus-visible {
+	color: var(--accent);
+	background: var(--surface);
+}
+
+.collatz {
+	display: block;
+	min-width: 48px;
+	min-height: 44px;
+	margin: 16px 0 0 auto;
+	padding-inline: 8px;
+	border: 1px solid transparent;
+	border-radius: 6px;
+	background: transparent;
+	color: var(--muted);
+	font: 0.8125rem / 1 var(--mono);
+	cursor: pointer;
+}
+
+.collatz:hover {
+	border-color: var(--line);
+	background: var(--surface);
+}
+
+.collatz:disabled {
+	display: none;
+}
+
+@media (max-width: 680px) {
+	.portfolio {
+		padding-block: 28px;
+	}
+
+	.hero {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.identity {
+		display: contents;
+	}
+
+	.identity h1 {
+		margin: 0;
+		font-size: clamp(36px, 11vw, 68px);
+	}
+
+	.identity nav {
+		grid-row: 3;
+	}
+
+	.profiles a {
+		min-height: 48px;
+	}
+}

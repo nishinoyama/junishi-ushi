@@ -1,14 +1,38 @@
 <!doctype html>
-<html lang="en">
+<html lang="ja">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="nishinoyama · GitHub · AtCoder · X · YouTube · note · pixiv" />
+    <link rel="stylesheet" href="/src/index.css" />
     <title>nishinoyama</title>
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <main class="portfolio">
+      <div class="hero">
+        <div class="identity">
+          <h1>nishinoyama</h1>
+          <nav aria-label="プロフィール">
+            <ul class="profiles">
+              <li><a href="https://github.com/nishinoyama" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://atcoder.jp/users/nishinoyama" target="_blank" rel="noopener noreferrer">AtCoder <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://x.com/nishinoyama0312" target="_blank" rel="noopener noreferrer">X <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://www.youtube.com/@nishinoyama0264" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://note.com/nishinoyama0312" target="_blank" rel="noopener noreferrer">note <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://www.pixiv.net/users/116043614" target="_blank" rel="noopener noreferrer">pixiv <span aria-hidden="true">↗</span></a></li>
+            </ul>
+          </nav>
+        </div>
+        <picture class="portrait">
+          <source media="(prefers-color-scheme: dark)" srcset="/rimmo.webp" />
+          <img src="/rimmo-light.webp" width="1474" height="1024" alt="オリジナルキャラクターのリモ" />
+        </picture>
+      </div>
+      <button class="collatz" type="button" data-collatz-counter disabled>
+        <span aria-live="polite">27</span>
+      </button>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
