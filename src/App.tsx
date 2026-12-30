@@ -1,6 +1,6 @@
 import { useState } from "react";
 import rimmoDark from "./assets/rimmo.png";
-import rimmoLight from "./assets/rimmo-light.png";
+import rimmoLight from "./assets/rimmo-light.webp";
 import "./App.css";
 
 const profiles = [
@@ -37,7 +37,7 @@ function App() {
 				</div>
 				<picture className="portrait">
 					<source media="(prefers-color-scheme: dark)" srcSet={rimmoDark} />
-					<img src={rimmoLight} width={2360} height={1640} alt="" />
+					<img src={rimmoLight} width={1474} height={1024} alt="" />
 				</picture>
 			</div>
 			<button
